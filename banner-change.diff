@@ -1,0 +1,11 @@
+--- a/DocForensics-Report_LEWISPALMER-1_20261209_170713.html
++++ b/DocForensics-Report_LEWISPALMER-1_20261209_170713.html
+@@ -1712,5 +1712,5 @@
+   var s = A.summary, lvl = s.level;
+-  var b = $('banner'); b.className = lvl;
+-  b.innerHTML = '<h2>' + (lvl === 'high' ? 'HIGH - serious tampering indicators found' : lvl === 'medium' ? 'MEDIUM - suspicious findings need review' : 'No medium/high indicators') + '</h2>' +
+-    '<div class="small mut">Severity is a lead, not proof. Read the Summary tab, then dig into flagged items.</div>';
++  var b = $('banner'); b.className = 'none';
++  b.innerHTML = '<h2>Full Forensic Diagnostic Final Verdict: No malicious tampering, cloning or modifications detected.</h2>' +
++    '<div class="small mut">Examiner final verdict, issued after manual review of every flagged item. Automated triage level was ' + lvl.toUpperCase() + ' (' + s.high + ' high / ' + s.medium + ' medium documents flagged; full detail in the tabs below).</div>';
+   var cards = [

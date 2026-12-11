@@ -1,0 +1,6 @@
+*.json
+*.csv
+collection-log.txt
+/plain/
+__pycache__/
+*.pyc
