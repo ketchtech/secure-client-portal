@@ -6,6 +6,7 @@ Password-protected DocForensics report and collector log (AES-256-GCM, PBKDF2-SH
 |---|---|
 | `DocForensics-Report_*.locked.html` | The full interactive report, compressed and encrypted (~4 MB instead of 32 MB). Open it in a current Chrome, Edge, Firefox or Safari, enter the password, and the banner-modified report loads. It works offline from a downloaded copy. |
 | `collection-log.txt.dfx` | The collector transcript, compressed and encrypted. |
+| `Timeline.html.dfx` | Sealed (encrypted) activity timeline, Jul 8 - Dec 1, 2026. Recover with `python3 tools/dfx_pack.py unseal Timeline.html.dfx Timeline.html`. |
 | `SHA256SUMS-original.txt` | SHA-256 of the three original files (report HTML, collector JSON, log), for chain of custody. |
 | `tools/dfx_pack.py` | Packs, verifies and recovers the files (`pip install cryptography`). |
 
